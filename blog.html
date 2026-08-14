@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editorial Blog & Trends | Fatty & Co.</title>
+  <meta name="description" content="Explore luxury interior design articles, modular kitchen trends, custom closet styling, and minimalist home design advice.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home2.html">Home 2</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main style="padding-top: 120px;">
+    <!-- --- BLOG LISTING HEADER --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 0 0;">
+      <div class="section-header">
+        <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.15em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs); display: block;">Design Insights</span>
+        <h2>The Editorial Gazette</h2>
+        <p>Stay updated with our curated essays exploring modular kitchen architecture, walk-in closets, and spatial minimalist living.</p>
+      </div>
+    </section>
+
+    <!-- --- BLOG CARDS GRID (Step 3 Alignment & Equal Heights) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 var(--space-2xl) 0;">
+      <div class="blog-grid">
+        
+        <!-- Blog Card 1 -->
+        <div class="card blog-card">
+          <div style="width: 100%; overflow: hidden; border-radius: var(--border-radius); margin-bottom: var(--space-md); aspect-ratio: 16/10;">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Minimalist kitchen cabinets" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="blog-meta">
+            <span>Kitchens</span>
+            <span>Aug 12, 2026</span>
+          </div>
+          <h3 class="blog-title">The Evolution of the Invisible Kitchen</h3>
+          <p class="blog-excerpt" style="color: var(--color-text-muted); font-size: var(--size-caption); text-align: center; margin-bottom: var(--space-md); flex-grow: 1;">How mitered edges, integrated extractors, and pocket panel doors are turning domestic culinary spaces into silent architectural elements.</p>
+          <a href="blog-single.html" class="btn btn-text blog-btn">Read Article</a>
+        </div>
+
+        <!-- Blog Card 2 -->
+        <div class="card blog-card">
+          <div style="width: 100%; overflow: hidden; border-radius: var(--border-radius); margin-bottom: var(--space-md); aspect-ratio: 16/10;">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Walk-in closets detailing" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="blog-meta">
+            <span>Wardrobes</span>
+            <span>Jul 28, 2026</span>
+          </div>
+          <h3 class="blog-title">Anatomy of the Monolithic Closet</h3>
+          <p class="blog-excerpt" style="color: var(--color-text-muted); font-size: var(--size-caption); text-align: center; margin-bottom: var(--space-md); flex-grow: 1;">Exploring walk-in wardrobe designs featuring integrated ambient lighting, custom modular drawers, and premium metal trim framing.</p>
+          <a href="blog-single.html" class="btn btn-text blog-btn">Read Article</a>
+        </div>
+
+        <!-- Blog Card 3 -->
+        <div class="card blog-card">
+          <div style="width: 100%; overflow: hidden; border-radius: var(--border-radius); margin-bottom: var(--space-md); aspect-ratio: 16/10;">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Minimal living spaces" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="blog-meta">
+            <span>Living Space</span>
+            <span>Jun 15, 2026</span>
+          </div>
+          <h3 class="blog-title">Warm Minimalism: Travertine & Wood</h3>
+          <p class="blog-excerpt" style="color: var(--color-text-muted); font-size: var(--size-caption); text-align: center; margin-bottom: var(--space-md); flex-grow: 1;">A guide to selecting materials that elevate lounge settings, blending light oak joinery panels with custom sand travertine details.</p>
+          <a href="blog-single.html" class="btn btn-text blog-btn">Read Article</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- --- SECTION 3B: CURATOR SPOTLIGHT (New Blog Section 1) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0; background-color: var(--color-surface);" id="blog-curator-spotlight">
+      <div class="about-grid grid-reverse">
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Designer Profile</span>
+          <h3>Sophia Vance on Silent Spaces</h3>
+          <p>"The best interiors are those that do not force themselves upon you. We want to design quiet backdrops that support the natural rhythms of life—where modular wardrobes feel like part of the structure, and kitchens dissolve into stone and timber veneers when dinner is finished."</p>
+          <p style="font-weight: var(--weight-bold-inline); color: var(--color-accent);">— Lead Architect, Fatty & Co.</p>
+        </div>
+        <div style="display: flex; justify-content: center;">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&h=500&q=80" alt="Sophia Vance portrait" style="width: 320px; height: 320px; border-radius: 50%; object-fit: cover; border: 3px solid var(--color-border); box-shadow: var(--shadow-premium);">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 3C: INSPIRATION GALLERY (New Blog Section 2) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0;" id="blog-inspiration-gallery">
+      <div class="section-header">
+        <h2>Architectural Visual Feed</h2>
+        <p>A curated feed of organic textures, low-key lighting configurations, and raw materials inspiring our current project catalog.</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 16/10;">
+          <img src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80" alt="Minimalist interior details" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 16/10;">
+          <img src="https://images.unsplash.com/photo-1618221381711-42ca8ab6e908?auto=format&fit=crop&w=800&q=80" alt="Bespoke furniture setup" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 3D: EDITORIAL NEWSLETTER (New Blog Section 3) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0; background-color: var(--color-surface);" id="blog-newsletter">
+      <div style="max-width: 700px; margin: 0 auto; padding-inline: var(--space-md); text-align: center; display: flex; flex-direction: column; align-items: center;">
+        <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Weekly Gazette</span>
+        <h2 style="margin-bottom: var(--space-sm);">Receive Custom Design Essays</h2>
+        <p style="margin-bottom: var(--space-lg);">Subscribe to our weekly editorial newsletter. We share insights on modular kitchen design, wardrobe fabrications, and trajectories in luxury minimalism.</p>
+        
+        <form id="blog-subscribe-form" style="width: 100%; display: flex; flex-direction: column; gap: var(--space-sm); background-color: var(--color-bg); padding: var(--space-lg); border-radius: var(--border-radius); border: 1px solid var(--color-border); box-shadow: var(--shadow-premium);">
+          <div class="form-group" style="margin-bottom: 0;">
+            <input type="email" id="subscribe-email" class="form-control" placeholder="reader@architecturedomestic.com" required>
+            <span class="error-message">A valid email address is required.</span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Join Reading List</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

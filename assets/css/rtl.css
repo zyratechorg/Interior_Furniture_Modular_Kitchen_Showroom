@@ -1,0 +1,72 @@
+/* --- RTL OVERRIDES (Step 5) --- */
+
+html[dir="rtl"] {
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+/* Typography elements */
+html[dir="rtl"] body {
+  font-family: var(--font-body);
+}
+
+/* Alignments & Positioning */
+html[dir="rtl"] .about-text,
+html[dir="rtl"] .form-group,
+html[dir="rtl"] .form-label,
+html[dir="rtl"] .error-message,
+html[dir="rtl"] .blog-card {
+  text-align: right;
+}
+
+html[dir="rtl"] .about-highlights .highlight-item {
+  border-left: none;
+  border-right: 2px solid var(--color-accent);
+  padding-left: 0;
+  padding-right: var(--space-sm);
+}
+
+/* Nav Drawer RTL Flow */
+html[dir="rtl"] .drawer {
+  right: auto;
+  left: -100%;
+  box-shadow: 10px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+html[dir="rtl"] .drawer.active {
+  left: 0;
+  right: auto;
+}
+
+html[dir="rtl"] .toast-msg {
+  right: auto;
+  left: var(--space-lg);
+  border-left: none;
+  border-right: 4px solid var(--color-success);
+}
+
+/* Service comparison tables */
+html[dir="rtl"] .compare-table th:first-child,
+html[dir="rtl"] .compare-table td:first-child {
+  text-align: right;
+}
+
+/* Blog Single blockquote RTL */
+html[dir="rtl"] .blog-single-content blockquote {
+  border-left: none;
+  border-right: 3px solid var(--color-accent);
+  padding-left: 0;
+  padding-right: var(--space-md);
+}
+
+/* Flip arrows in slideshows and carousels */
+html[dir="rtl"] .carousel-btn.prev i,
+html[dir="rtl"] .carousel-btn.next i {
+  transform: rotate(180deg);
+}
+
+/* Margins and Paddings using logical properties - Fallback fixes for non-compliant elements */
+html[dir="rtl"] .highlight-item {
+  margin-inline-start: 0;
+  margin-inline-end: var(--space-xs);
+}

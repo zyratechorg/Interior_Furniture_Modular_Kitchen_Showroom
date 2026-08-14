@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Fatty & Co. Bespoke Kitchens & Closets</title>
+  <meta name="description" content="Explore custom modular kitchen designs, walk-in closets, wardrobe layouts, and material curations. Compare our premium design tiers.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home2.html">Home 2</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main style="padding-top: 120px;">
+    <!-- --- SERVICES HEADER --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 0 0;">
+      <div class="section-header">
+        <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.15em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs); display: block;">Bespoke Design Services</span>
+        <h2>Elevating Domestic Habitats</h2>
+        <p>We provide full-service interior architectural design, modular manufacturing, and custom furniture curation for luxury homes.</p>
+      </div>
+    </section>
+
+    <!-- --- SERVICE CARDS (Step 3 alignment) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0;">
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 1400px; margin: 0 auto; padding-inline: var(--space-md);">
+        <!-- Service Card 1 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-cooking-pot"></i></div>
+          <h3 class="card-title">Modular Kitchen Curation</h3>
+          <p class="card-text">Custom European kitchen modules designed to optimize cooking workflows. Includes layout planning, integrated cabinet selections, and worktop stone curation.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-door"></i></div>
+          <h3 class="card-title">Bespoke Closets & Wardrobes</h3>
+          <p class="card-text">Tailored master suite walk-in closets and floor-to-ceiling sliding wardrobe setups. Uses dust-resistant drawer tracks, luxury hangers, and concealed lighting.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-compass"></i></div>
+          <h3 class="card-title">Architectural Spatial Layouts</h3>
+          <p class="card-text">Full interior space layout advisory, planning electrical concealments, low-profile wall panels, and positioning customized partition doors.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-palette"></i></div>
+          <h3 class="card-title">Material & Finish Consultancy</h3>
+          <p class="card-text">Detailed advisory sessions at our flagship showroom guiding selections of imported stones, ecological timber veneers, and custom hardware finishes.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-lightbulb"></i></div>
+          <h3 class="card-title">Concealed Lighting Systems</h3>
+          <p class="card-text">Ambient LED channels integrated directly into modular shelving units, cabinet drawers, and closet rails. Automatically triggered via micro-motion sensors.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-frame-corners"></i></div>
+          <h3 class="card-title">Metal & Glass Fabrications</h3>
+          <p class="card-text">Custom satin-bronze aluminum frames, tinted glass partition doors, and mitered metal shelf details tailored to add contrast to minimal timber setups.</p>
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="margin-top: auto;">Enquire</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 2B: ECO-TIMBER CURATION (New Service Section 1) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0; background-color: var(--color-surface);" id="service-eco-timber">
+      <div class="about-grid grid-reverse">
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Material Integrity</span>
+          <h3>Responsible Timber Selection</h3>
+          <p>We source only FSC-certified European Oak, Baltic Birch, and American Walnut. Our timbers are dried in custom solar kilns to guarantee moisture structural stability and prevent cabinet warping over years of usage.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-circle-notch" style="color: var(--color-accent);"></i> Zero-formaldehyde emission adhesives</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-circle-notch" style="color: var(--color-accent);"></i> Natural wax and food-safe plant oil finishes</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-circle-notch" style="color: var(--color-accent);"></i> Tactile, textured wire-brushed panels</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary">Request Material Swatches</a>
+        </div>
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Sustainable wood finishes closeup" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 2C: FABRICATION STUDIO (New Service Section 2) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0;" id="service-fabrication">
+      <div class="about-grid">
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" alt="Cabinetry Workshop details" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Craftsmanship Studio</span>
+          <h3>Bespoke CNC Panel Milling</h3>
+          <p>Our workshop combines old-world joint work with precision computer numerical control (CNC) milling, cutting cabinet frames with sub-millimeter tolerances to ensure flush fits.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-cpu" style="color: var(--color-accent);"></i> Micro-tolerance cutting rails</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-cube" style="color: var(--color-accent);"></i> Concealed dowel structural joints</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-wrench" style="color: var(--color-accent);"></i> Strict hand-finished panel inspections</li>
+          </ul>
+          <a href="about.html" class="btn btn-secondary">Learn About Our Milestones</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 2D: WHITE-GLOVE FITTING (New Service Section 3) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0; background-color: var(--color-surface);" id="service-fitting">
+      <div class="about-grid grid-reverse">
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Project Delivery</span>
+          <h3>White-Glove Site Integration</h3>
+          <p>Fitting premium modular elements requires skilled precision. Our installation team is comprised of senior carpenters who coordinate directly with site architects to manage leveling, plumbing connections, and built-in appliance integrations.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-truck" style="color: var(--color-accent);"></i> Custom padded crates and damage-proof transit</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-shield-check" style="color: var(--color-accent);"></i> Laser-level aligners for cabinet accuracy</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-sparkles" style="color: var(--color-accent);"></i> Complete final cleanup, oiling, and testing</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary">Book Showroom Visit</a>
+        </div>
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1618221381711-42ca8ab6e908?auto=format&fit=crop&w=1000&q=80" alt="Cabinetry installation work" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION COMPARISON TABLE (Step 9.3 comparison details) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0; background-color: var(--color-surface);">
+      <div class="section-header">
+        <h2>Design Collection Comparison</h2>
+        <p>Review the specific architectural specifications, premium hardware options, and services included in our design lines.</p>
+      </div>
+
+      <div style="max-width: 1200px; margin: 0 auto; padding-inline: var(--space-md);">
+        <div class="compare-table-wrapper">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Specification</th>
+                <th>Essential Line</th>
+                <th>Signature Line</th>
+                <th>Bespoke Monolith</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core Material</td>
+                <td>Premium Moisture-Resistant MDF</td>
+                <td>Eco-certified Baltic Birch Plywood</td>
+                <td>Solid Blockboard / Hardwood timber</td>
+              </tr>
+              <tr>
+                <td>Cabinet Hardware</td>
+                <td>Blum standard hinges</td>
+                <td>Blum Legrabox soft-close tracks</td>
+                <td>Custom concealed Italian pivot systems</td>
+              </tr>
+              <tr>
+                <td>Lighting Details</td>
+                <td>Not included</td>
+                <td>Integrated warm LED strip tracks</td>
+                <td>Concealed motion-sensor ambient lighting</td>
+              </tr>
+              <tr>
+                <td>Cabinet Dimensioning</td>
+                <td>Standard grid sizing</td>
+                <td>Semi-custom heights & depths</td>
+                <td>100% custom-fit architectural sizing</td>
+              </tr>
+              <tr>
+                <td>Advisory Sessions</td>
+                <td>1 design review round</td>
+                <td>3 detail advisory revisions</td>
+                <td>Unlimited senior architect consults</td>
+              </tr>
+              <tr>
+                <td>Installation Support</td>
+                <td>Curbside drop off</td>
+                <td>Professional assembly & fitment</td>
+                <td>White-glove delivery, fitment & cleanup</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

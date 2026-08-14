@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Portfolio Collection | Fatty & Co.</title>
+  <meta name="description" content="Explore Fatty & Co.'s premium interior design portfolio featuring modular kitchen curations, master closets, and custom minimal lounges.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home2.html">Home 2</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main style="padding-top: 120px;">
+    <!-- --- PORTFOLIO INTRO --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 0 0;">
+      <div class="section-header">
+        <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.15em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs); display: block;">Design Curation</span>
+        <h2>Architectural Showcases</h2>
+        <p>A meticulous assembly of custom modular kitchens, master dressing closets, and low-profile lounge furniture designed for luxury minimalism.</p>
+      </div>
+    </section>
+
+    <!-- --- PORTFOLIO SHOWCASE (Asymmetrical Masonry Grid) --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0;" id="portfolio-grid-section">
+      <div class="portfolio-grid">
+        <!-- Item 1 (Wide Kitchen Portfolio) -->
+        <div class="portfolio-item col-8">
+          <div class="portfolio-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80" alt="Nordic Modular Kitchen Concept" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Modular Kitchen</span>
+            <h3 class="portfolio-title">Nordic Ash Kitchen Curation</h3>
+            <p class="portfolio-desc">Minimalist panel design featuring solid ash cabinetry, hidden handles, and integrated quartzite worktops.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 (Portrait Closet Portfolio) -->
+        <div class="portfolio-item col-4">
+          <div class="portfolio-img-wrapper portrait">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80" alt="Walk-in Wardrobe Setup" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Wardrobe Style</span>
+            <h3 class="portfolio-title">Monolithic Walk-in Closet</h3>
+            <p class="portfolio-desc">Satin-bronze aluminum framing paired with tinted glass doors and custom velvet insert cases.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 (Square Living Room Portfolio) -->
+        <div class="portfolio-item col-4">
+          <div class="portfolio-img-wrapper square">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Minimal Lounge Furniture" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Living Room</span>
+            <h3 class="portfolio-title">Warm Sand Lounge</h3>
+            <p class="portfolio-desc">Low-profile linen modular seating surrounding a solid Travertine coffee block.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 (Wide Kitchen Detail) -->
+        <div class="portfolio-item col-8">
+          <div class="portfolio-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1200&q=80" alt="Urban Charcoal Kitchen Set" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Modular Kitchen</span>
+            <h3 class="portfolio-title">Urban Charcoal Culinarium</h3>
+            <p class="portfolio-desc">Dark oak veneer cabinetry with matte black steel components and integrated premium cooktops.</p>
+          </div>
+        </div>
+
+        <!-- Item 5 (Travertine Table Detail) -->
+        <div class="portfolio-item col-4">
+          <div class="portfolio-img-wrapper square">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Bespoke Travertine Table" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Living Room</span>
+            <h3 class="portfolio-title">Travertine Coffee Table</h3>
+            <p class="portfolio-desc">Raw textured marble blocks joined with custom inset bronze support structures.</p>
+          </div>
+        </div>
+
+        <!-- Item 6 (Concealed Cabinet Detail) -->
+        <div class="portfolio-item col-4">
+          <div class="portfolio-img-wrapper square">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Bespoke Cabinet Hinges" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Modular Kitchen</span>
+            <h3 class="portfolio-title">Invisible Joint Detail</h3>
+            <p class="portfolio-desc">Austrian-engineered hinges integrated flush inside cabinet doors for clean profiles.</p>
+          </div>
+        </div>
+
+        <!-- Item 7 (Closet Drawer Setup) -->
+        <div class="portfolio-item col-4">
+          <div class="portfolio-img-wrapper square">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=80" alt="Walk-in Closet Drawers" loading="lazy">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Wardrobe Style</span>
+            <h3 class="portfolio-title">Modular Leather Drawers</h3>
+            <p class="portfolio-desc">Custom-sized wardrobe pull cases with hand-stitched leather panels and velvet lining.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- PORTFOLIO SPECIFICATIONS (The 3 Sections with Images & Animations) --- -->
+
+    <!-- --- SECTION A: BESPOKE KITCHEN SPEC (Portfolio Section 1) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0; background-color: var(--color-surface);" id="portfolio-kitchen-detail">
+      <div class="about-grid grid-reverse">
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Featured Setup</span>
+          <h3>Cabinetry Without Boundaries</h3>
+          <p>Our Nordic Ash systems feature completely concealed functional components. Drawer panels are precision-mitered at a 45-degree angle to enable seamless handle-free operations.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Solid ash wood veneers with organic beeswax sealant</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Blum Legrabox drawer runner mechanics</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Seamless countertop integration with Quartzite</li>
+          </ul>
+          <a href="services.html" class="btn btn-secondary">Explore Kitchen Line</a>
+        </div>
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="Bespoke Kitchen Details" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION B: WARDROBE STRUCTURES SPEC (Portfolio Section 2) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0;" id="portfolio-wardrobe-detail">
+      <div class="about-grid">
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=80" alt="Walk-in Wardrobe details" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Closet Architecture</span>
+          <h3>Organized Spatial Order</h3>
+          <p>Concealed wardrobe frames made of anodized bronze aluminum pairing with custom-stitched leather pull cases. Fits seamlessly into standard room alcoves.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Dust-blocking track joints with dual-sided dampers</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Micro-sensor warm LED lights integrated in hanging rails</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Integrated velvet jewelry trays and watch-winder modules</li>
+          </ul>
+          <a href="services.html" class="btn btn-secondary">Explore Wardrobe Systems</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION C: TRAVERTINE & OAK SPEC (Portfolio Section 3) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0; background-color: var(--color-surface);" id="portfolio-travertine-detail">
+      <div class="about-grid grid-reverse">
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Tactile Curation</span>
+          <h3>Travertine & Raw Oak</h3>
+          <p>We combine rough-cut Travertine stone blocks with planed oak planks to build a high-contrast warm minimalist furniture lineup.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: var(--space-xs); margin-bottom: var(--space-md); padding: 0;">
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Travertine marble selected from Italian quarries</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Custom mortise and tenon timber joints</li>
+            <li style="display: flex; align-items: center; gap: var(--space-xs);"><i class="ph ph-check" style="color: var(--color-accent);"></i> Stain-resistant nano coating for marble surface</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary">Schedule Curation Session</a>
+        </div>
+        <div class="portfolio-img-wrapper" style="box-shadow: var(--shadow-premium); border-radius: var(--border-radius); overflow: hidden; aspect-ratio: 4/3;">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80" alt="Travertine furniture block closeups" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </section>
+
+    <!-- --- PORTFOLIO CALL TO ACTION --- -->
+    <section class="cta-section reveal" style="padding: var(--space-2xl) 0;">
+      <div class="cta-container">
+        <h2>Bring These Concepts Home</h2>
+        <p>Arrange an exclusive preview session at our Design District showroom or coordinate a virtual consultation to start customized cabinetry drawings.</p>
+        <div class="button-group" style="margin-top: var(--space-lg);">
+          <a href="contact.html" class="btn btn-primary">Request Design Consult</a>
+          <a href="services.html" class="btn btn-secondary">Compare Materials Tiers</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

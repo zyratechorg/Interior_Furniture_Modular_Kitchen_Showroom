@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatty & Co. | Bespoke Architectural Spaces & Kitchens</title>
+  <meta name="description" content="Explore custom design materials, modular kitchens, and custom walk-in closets. Experience luxury minimalism with our interactive material visualizer.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home2.html" class="active">Home 2</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <!-- RTL Toggle (Step 5) -->
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <!-- Theme Toggle (Step 6) -->
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <!-- Hamburger Button (Tablet/Mobile) -->
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html" class="active">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- --- HERO WITH 4K BACKGROUND IMAGE (Home 2 Unique Hero - Step 9.2 & 11) --- -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=3840&q=90') center/cover no-repeat;"></div>
+      <div class="hero-container">
+        <span class="hero-subtitle">Bespoke Fabrication</span>
+        <h1 class="hero-title">Architectural Integrity in Every Line.</h1>
+        <p class="hero-desc">Explore premium luxury spaces created through precision planning, natural finishes, and custom European modular kitchen designs.</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn btn-primary">Book Consultation</a>
+          <a href="#visualizer" class="btn btn-secondary">Material Curation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- INTERACTIVE MATERIAL VISUALIZER (Home 2 Unique Feature - Step 9.2) --- -->
+    <section class="visualizer-section reveal" id="visualizer">
+      <div class="section-header">
+        <h2>Material Curation Studio</h2>
+        <p>Select a category and interact with premium wood species, textiles, and stones to design your bespoke modular setup.</p>
+      </div>
+
+      <div class="visualizer-grid">
+        <!-- Live Image Preview Box -->
+        <div class="visualizer-preview">
+          <!-- Kitchen Options -->
+          <img id="kitchen-oak" class="visualizer-img active" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80" alt="Nordic Ash Finish">
+          <img id="kitchen-walnut" class="visualizer-img" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="Warm Walnut Finish">
+          <img id="kitchen-charcoal" class="visualizer-img" src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1000&q=80" alt="Charcoal Oak Finish">
+          
+          <!-- Closet Options -->
+          <img id="closet-linen" class="visualizer-img" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=80" alt="Linen Textured Closets">
+          <img id="closet-bronze" class="visualizer-img" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Satin Bronze closet">
+          <img id="closet-ashwood" class="visualizer-img" src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1000&q=80" alt="Ashwood closets">
+          
+          <!-- Stone Options -->
+          <img id="stone-carrara" class="visualizer-img" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80" alt="White Carrara Stone">
+          <img id="stone-travertine" class="visualizer-img" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Warm Travertine Stone">
+          <img id="stone-sandstone" class="visualizer-img" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" alt="Desert Sandstone tops">
+        </div>
+
+        <!-- Controls Box -->
+        <div class="visualizer-controls">
+          <div class="visualizer-tabs">
+            <button class="visualizer-tab active" data-category="kitchen">Kitchens</button>
+            <button class="visualizer-tab" data-category="closet">Wardrobes</button>
+            <button class="visualizer-tab" data-category="stone">Stone Countertops</button>
+          </div>
+
+          <!-- Tab Group 1: Kitchen Options -->
+          <div class="visualizer-options active" id="kitchen-options">
+            <div class="visualizer-option active" data-img="kitchen-oak">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=200&q=80" alt="Nordic Ash thumbnail">
+              <span class="visualizer-name">Nordic Ash</span>
+            </div>
+            <div class="visualizer-option" data-img="kitchen-walnut">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=200&q=80" alt="Warm Walnut thumbnail">
+              <span class="visualizer-name">Warm Walnut</span>
+            </div>
+            <div class="visualizer-option" data-img="kitchen-charcoal">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=200&q=80" alt="Charcoal Veneer thumbnail">
+              <span class="visualizer-name">Charcoal Veneer</span>
+            </div>
+          </div>
+
+          <!-- Tab Group 2: Closet Options -->
+          <div class="visualizer-options" id="closet-options">
+            <div class="visualizer-option" data-img="closet-linen">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=200&q=80" alt="Linen Gray thumbnail">
+              <span class="visualizer-name">Linen Gray</span>
+            </div>
+            <div class="visualizer-option" data-img="closet-bronze">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=200&q=80" alt="Bronze Trim thumbnail">
+              <span class="visualizer-name">Satin Bronze</span>
+            </div>
+            <div class="visualizer-option" data-img="closet-ashwood">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=200&q=80" alt="Ashwood Cabinet thumbnail">
+              <span class="visualizer-name">Natural Ashwood</span>
+            </div>
+          </div>
+
+          <!-- Tab Group 3: Stone Options -->
+          <div class="visualizer-options" id="stone-options">
+            <div class="visualizer-option" data-img="stone-carrara">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=200&q=80" alt="White Carrara thumbnail">
+              <span class="visualizer-name">White Carrara</span>
+            </div>
+            <div class="visualizer-option" data-img="stone-travertine">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=200&q=80" alt="Warm Travertine thumbnail">
+              <span class="visualizer-name">Beige Travertine</span>
+            </div>
+            <div class="visualizer-option" data-img="stone-sandstone">
+              <img class="visualizer-thumb" src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=200&q=80" alt="Desert Sandstone thumbnail">
+              <span class="visualizer-name">Desert Quartz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 3: REORGANIZED ABOUT --- -->
+    <section style="padding: var(--space-2xl) 0; background-color: var(--color-surface);" class="reveal">
+      <div class="section-header">
+        <h2>Refined Spatial Craftsmanship</h2>
+        <p>We work at the intersection of architecture and bespoke carpentry, fabricating high-end kitchen frameworks and modern wardrobes.</p>
+      </div>
+
+      <div style="max-width: 1000px; margin: 0 auto; padding-inline: var(--space-md); text-align: center;">
+        <p style="font-size: var(--size-lead); margin-bottom: var(--space-xl); color: var(--color-text);">Through 15 years of project delivery across three continents, our mission has remained unchanged: to create spaces of quiet elegance and architectural integrity.</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); margin-top: var(--space-xl);">
+          <div style="border: 1px solid var(--color-border); padding: var(--space-lg); border-radius: var(--border-radius); background-color: var(--color-bg);">
+            <h3 style="color: var(--color-accent); font-size: 2.5rem; margin-bottom: var(--space-xs);">150+</h3>
+            <p style="font-size: var(--size-caption); margin: 0;">Completed Showcases</p>
+          </div>
+          <div style="border: 1px solid var(--color-border); padding: var(--space-lg); border-radius: var(--border-radius); background-color: var(--color-bg);">
+            <h3 style="color: var(--color-accent); font-size: 2.5rem; margin-bottom: var(--space-xs);">12</h3>
+            <p style="font-size: var(--size-caption); margin: 0;">Design Awards</p>
+          </div>
+          <div style="border: 1px solid var(--color-border); padding: var(--space-lg); border-radius: var(--border-radius); background-color: var(--color-bg);">
+            <h3 style="color: var(--color-accent); font-size: 2.5rem; margin-bottom: var(--space-xs);">100%</h3>
+            <p style="font-size: var(--size-caption); margin: 0;">Ecological Timber</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 4: REORGANIZED SERVICES (Feature Showcase List) --- -->
+    <section style="padding: var(--space-2xl) 0;" class="reveal">
+      <div class="section-header">
+        <h2>Premium Material Selection</h2>
+        <p>Explore the bespoke design steps and standard modular parts built into every Fatty & Co. layout.</p>
+      </div>
+
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 1400px; margin: 0 auto; padding-inline: var(--space-md);">
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-squares-four"></i></div>
+          <h3 class="card-title">Precision Joinery</h3>
+          <p class="card-text">Every door panel features mitered cabinet edges and custom invisible soft-close tracks from Austria.</p>
+          <a href="services.html" class="btn btn-text">Read Specs</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-drop"></i></div>
+          <h3 class="card-title">Sustainable Finishes</h3>
+          <p class="card-text">We select non-toxic low-VOC oils, natural beeswax coatings, and matte powder finishes for daily durability.</p>
+          <a href="services.html" class="btn btn-text">Read Specs</a>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-sparkles"></i></div>
+          <h3 class="card-title">Smart Integration</h3>
+          <p class="card-text">Built-in interior warm lighting sensors, concealed plug ports, and integrated kitchen extraction hubs.</p>
+          <a href="services.html" class="btn btn-text">Read Specs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- CTA CONSULTATION (Validation Protected) --- -->
+    <section class="cta-section reveal" id="consultation">
+      <div class="cta-container">
+        <h2>Design Your Sanctum</h2>
+        <p>Book a design consultation with our senior designers. Realize your custom kitchen or walk-in closet space today.</p>
+        
+        <form id="consult-form" style="max-width: 600px; margin: 30px auto 0; background: var(--color-surface); padding: var(--space-lg); border-radius: var(--border-radius); border: 1px solid var(--color-border); box-shadow: var(--shadow-premium);">
+          <div class="form-group">
+            <label for="consult-name" class="form-label">Full Name</label>
+            <input type="text" id="consult-name" class="form-control" placeholder="Jane Doe" required>
+            <span class="error-message">Name is required.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="consult-email" class="form-label">Email Address</label>
+            <input type="email" id="consult-email" class="form-control" placeholder="jane@example.com" required>
+            <span class="error-message">A valid email address is required.</span>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" id="consult-terms" required>
+            <label for="consult-terms">I accept the Terms & Conditions and request dynamic design support.</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Schedule My Curation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

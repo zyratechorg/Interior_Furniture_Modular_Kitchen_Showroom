@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Fatty & Co. | Visit Our Showroom</title>
+  <meta name="description" content="Get in touch with Fatty & Co. Book a showroom tour or request a home consultation for custom modular kitchens and wardrobe installations.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="home2.html">Home 2</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main style="padding-top: 120px;">
+    <!-- --- CONTACT HEADER --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 0 0;">
+      <div class="section-header">
+        <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.15em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs); display: block;">Get in Touch</span>
+        <h2>Begin Your Journey</h2>
+        <p>Whether you want to visit our physical showroom, ask a specification question, or schedule a home visit, we are here to support your project.</p>
+      </div>
+    </section>
+
+    <!-- --- CONTACT LAYOUT --- -->
+    <section class="reveal" style="padding: var(--space-xl) 0 var(--space-2xl) 0;">
+      <div class="about-grid grid-reverse">
+        
+        <!-- Details & Map Column -->
+        <div style="display: flex; flex-direction: column; gap: var(--space-xl);">
+          
+          <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+            <h3>Showroom Details</h3>
+            <p style="margin: 0;"><i class="ph ph-map-pin" style="color: var(--color-accent);"></i> 742 Luxe Avenue, Design District, Beverly Hills, CA 90210</p>
+            <p style="margin: 0;"><i class="ph ph-phone" style="color: var(--color-accent);"></i> +1-555-019-2831</p>
+            <p style="margin: 0;"><i class="ph ph-envelope" style="color: var(--color-accent);"></i> design@fattyandco.com</p>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: var(--space-sm);">
+            <h4>Opening Hours</h4>
+            <p style="margin: 0; font-size: var(--size-label);">Monday - Saturday: 9:00 AM - 7:00 PM</p>
+            <p style="margin: 0; font-size: var(--size-label);">Sunday: Closed</p>
+          </div>
+
+          <!-- Embedded Map (Google Maps iframe styled minimally) -->
+          <div style="width: 100%; height: 300px; border-radius: var(--border-radius); overflow: hidden; border: 1px solid var(--color-border); box-shadow: var(--shadow-premium);">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3301.7644265438883!2d-118.40321288478229!3d34.07548988059882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04cebe7e11%3A0x6b1076b2512140a3!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" 
+              width="100%" 
+              height="100%" 
+              style="border:0; filter: grayscale(1) contrast(1.1) invert(0);" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div style="display: flex; gap: var(--space-md); font-size: 1.5rem;">
+            <a href="#" class="icon-btn" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" class="icon-btn" aria-label="Pinterest"><i class="ph ph-pinterest-logo"></i></a>
+            <a href="#" class="icon-btn" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+          </div>
+        </div>
+
+        <!-- Contact Form Column -->
+        <div style="background-color: var(--color-surface); padding: var(--space-xl); border-radius: var(--border-radius); border: 1px solid var(--color-border); box-shadow: var(--shadow-premium);">
+          <h3>Request Consultation</h3>
+          <p style="margin-bottom: var(--space-lg);">Provide details about your kitchen, wardrobe, or living room furniture requirements and our designers will reply within 24 hours.</p>
+
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Your Name</label>
+              <input type="text" id="contact-name" class="form-control" placeholder="Johnathan Doe" required>
+              <span class="error-message">Name is required.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address</label>
+              <input type="email" id="contact-email" class="form-control" placeholder="john@domain.com" required>
+              <span class="error-message">A valid email address is required.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Project Details</label>
+              <textarea id="contact-message" class="form-control" rows="5" placeholder="Outline space sizes, modular kitchen preferences, timber tones, etc." required></textarea>
+              <span class="error-message">Please enter details about your request.</span>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="contact-consent" required>
+              <label for="contact-consent">I accept the Terms & Conditions and privacy guidelines.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

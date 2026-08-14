@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatty & Co. | Premium Interior Design & Modular Kitchens</title>
+  <meta name="description" content="Discover premium modular kitchens, custom wardrobes, and bespoke living room furniture. Experience luxury minimalism with Fatty & Co. Book your consultation today.">
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  
+  <!-- Phosphor Icons Script -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  
+  <!-- JSON-LD Structured Data (SEO Step 14) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FurnitureStore",
+    "name": "Fatty & Co.",
+    "description": "Premium Interior Furniture & Modular Kitchen Showroom focusing on luxury minimalism.",
+    "url": "https://fattyandco.com",
+    "telephone": "+1-555-019-2831",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "742 Luxe Avenue",
+      "addressLocality": "Design District",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION (Step 4) --- -->
+  <header class="header" id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="logo">Fatty & Co.</a>
+      
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="home2.html">Home 2</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      
+      <!-- Right Side Actions -->
+      <div class="nav-actions">
+        <!-- RTL Toggle: Uses ⇄ arrow symbol (Step 5) -->
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction" id="rtl-toggle">⇄</button>
+        <!-- Theme Toggle: Swaps Moon/Sun (Step 6) -->
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme" id="theme-toggle">
+          <i class="ph ph-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary" id="login-nav-btn">Login</a>
+        <!-- Hamburger Button (Tablet/Mobile) -->
+        <button class="icon-btn hamburger-btn" aria-label="Open Menu" id="hamburger-toggle">
+          <i class="ph ph-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- HAMBURGER DRAWER (Step 4) --- -->
+  <div class="backdrop" id="backdrop"></div>
+  <div class="drawer" id="drawer">
+    <div class="drawer-header">
+      <span class="logo">Fatty & Co.</span>
+      <button class="icon-btn drawer-close-btn" aria-label="Close Menu" id="drawer-close">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="home2.html">Home 2</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+      <div class="drawer-settings">
+        <!-- RTL inside drawer -->
+        <button class="icon-btn rtl-toggle-btn" aria-label="Toggle Direction">⇄</button>
+        <!-- Theme Toggle inside drawer -->
+        <button class="icon-btn theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="ph ph-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- --- SECTION 1: HERO (Step 9.1 & 11) --- -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;"></div>
+      <div class="hero-container">
+        <span class="hero-subtitle">Editorial Showcase</span>
+        <h1 class="hero-title">Timeless Architecture, Minimalist Living.</h1>
+        <p class="hero-desc">Bespoke modular kitchens, master closets, and architectural furniture layouts tailored for modern luxury lifestyles.</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn btn-primary">Book Consultation</a>
+          <a href="services.html" class="btn btn-secondary">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 2: SERVICES (Step 9.1 Card Grid & Step 3 Alignment Rules) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0;" id="services">
+      <div class="section-header">
+        <h2>Tailored Architectural Solutions</h2>
+        <p>From conceptual masterplans to final premium furniture curation, we craft spaces with precision and elegant minimalism.</p>
+      </div>
+      
+      <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); max-width: 1400px; margin: 0 auto; padding-inline: var(--space-md);">
+        <!-- Service Card 1 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-cooking-pot"></i></div>
+          <h3 class="card-title">Modular Kitchens</h3>
+          <p class="card-text">High-performance culinary spaces blending German engineering with architectural timber and premium stone finishes.</p>
+          <a href="services.html" class="btn btn-text">Read More</a>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-door"></i></div>
+          <h3 class="card-title">Bespoke Wardrobes</h3>
+          <p class="card-text">Sophisticated storage, walk-in closets, and dressing spaces featuring integrated smart ambient lighting and leather wraps.</p>
+          <a href="services.html" class="btn btn-text">Read More</a>
+        </div>
+        <!-- Service Card 3 -->
+        <div class="card">
+          <div class="card-icon"><i class="ph ph-armchair"></i></div>
+          <h3 class="card-title">Living Furniture</h3>
+          <p class="card-text">Curated layouts of low-profile lounges, modular seating, and architectural elements tailored for refined interior landscapes.</p>
+          <a href="services.html" class="btn btn-text">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 3: ABOUT (Step 9.1) --- -->
+    <section class="about-section reveal" id="about">
+      <div class="about-grid">
+        <div class="about-img-box">
+          <img src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=80" alt="Minimalist interior details">
+          <img src="https://images.unsplash.com/photo-1618221381711-42ca8ab6e908?auto=format&fit=crop&w=600&q=80" alt="Bespoke furniture setup">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt="Nordic Cabinet details">
+          <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=600&q=80" alt="Wardrobe panel frames">
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Travertine finish closeup">
+        </div>
+        <div class="about-text">
+          <span style="color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-weight: var(--weight-bold-inline); margin-bottom: var(--space-xs);">Our Philosophy</span>
+          <h3>Form Follows Emotion.</h3>
+          <p>At Fatty & Co., we strip away the superfluous to create highly functional, calm spaces. We believe the home is an extension of the self—a sanctuary defined by warm lighting, natural textures, and meticulous spatial configurations.</p>
+          <p>Every modular partition, kitchen cabinet, and wardrobe drawer is crafted from responsibly sourced oak, custom terrazzo, and anodized aluminum, celebrating raw material integrity.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <h4>15+ Years</h4>
+              <p>Crafting bespoke luxury interiors globally</p>
+            </div>
+            <div class="highlight-item">
+              <h4>100% Custom</h4>
+              <p>Designed and manufactured to custom dimensions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 4: PORTFOLIO TEASER (Links to dedicated portfolio.html) --- -->
+    <section class="reveal" style="padding: var(--space-2xl) 0;" id="portfolio-teaser">
+      <div class="section-header">
+        <h2>The Architectural Collection</h2>
+        <p>Explore a featured selection of custom modular kitchens and master closet systems crafted for modern purists.</p>
+      </div>
+
+      <div class="portfolio-grid teaser-grid">
+        <!-- Item 1 (Wide Kitchen Portfolio Teaser) -->
+        <div class="portfolio-item col-6">
+          <div class="portfolio-img-wrapper" style="aspect-ratio: 16/10;">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80" alt="Nordic Modular Kitchen Concept" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Modular Kitchen</span>
+            <h3 class="portfolio-title">Nordic Ash Kitchen Curation</h3>
+            <p class="portfolio-desc">Minimalist panel design featuring solid ash cabinetry, hidden handles, and integrated quartzite worktops.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 (Closet Portfolio Teaser) -->
+        <div class="portfolio-item col-6">
+          <div class="portfolio-img-wrapper" style="aspect-ratio: 16/10;">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1200&q=80" alt="Walk-in Wardrobe Setup" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <div class="portfolio-content">
+            <span class="portfolio-category">Wardrobe Style</span>
+            <h3 class="portfolio-title">Monolithic Walk-in Closet</h3>
+            <p class="portfolio-desc">Satin-bronze aluminum framing paired with tinted glass doors and custom velvet insert cases.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-xl);">
+        <a href="portfolio.html" class="btn btn-primary">View Full Portfolio Collection</a>
+      </div>
+    </section>
+
+    <!-- --- SECTION 5: TESTIMONIALS (Step 9.1 Slider Carousel) --- -->
+    <section class="testimonials-section reveal" id="testimonials">
+      <div class="section-header">
+        <h2>What Our Clients Say</h2>
+        <p>Discover how we transform houses into bespoke sanctuaries of comfort and design excellence.</p>
+      </div>
+
+      <div class="testimonial-carousel">
+        <button class="icon-btn carousel-btn prev" aria-label="Previous Slide">
+          <i class="ph ph-caret-left"></i>
+        </button>
+        
+        <div class="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-quote">"Fatty & Co. delivered a modular kitchen that surpassed our design dreams. The travertine finishes and hidden drawers feel incredibly premium and functional. Complete design mastery."</div>
+            <div class="testimonial-author">Eleanor Vance</div>
+            <div class="testimonial-role">Architect, Vance Studio</div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-quote">"The wardrobe installation changed the flow of our master suite. The integration of leather inserts and low-key warm lights provides a beautiful boutique experience every morning."</div>
+            <div class="testimonial-author">Julian K.</div>
+            <div class="testimonial-role">Residential Client, Design District</div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-quote">"Their luxury minimalism is not cold—it is warm, inviting, and practical. The team guided us through material choices with unmatched patience and attention to details."</div>
+            <div class="testimonial-author">Sarah & David M.</div>
+            <div class="testimonial-role">Homeowners, Beverly Hills</div>
+          </div>
+        </div>
+
+        <button class="icon-btn carousel-btn next" aria-label="Next Slide">
+          <i class="ph ph-caret-right"></i>
+        </button>
+
+        <div class="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- --- SECTION 6: CTA / CONSULTATION BOOKING (Step 9.1 & 12 Form Validation) --- -->
+    <section class="cta-section reveal" id="consultation">
+      <div class="cta-container">
+        <h2>Experience Fatty & Co.</h2>
+        <p>Book a visit to our flagship showroom or arrange a virtual design consultation with one of our master architects.</p>
+        
+        <!-- Consultation Booking Form -->
+        <form id="booking-form" style="max-width: 600px; margin: 30px auto 0; background: var(--color-surface); padding: var(--space-lg); border-radius: var(--border-radius); border: 1px solid var(--color-border); box-shadow: var(--shadow-premium);">
+          <div class="form-group">
+            <label for="booking-name" class="form-label">Full Name</label>
+            <input type="text" id="booking-name" class="form-control" placeholder="John Doe" required>
+            <span class="error-message">Name is required.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-email" class="form-label">Email Address</label>
+            <input type="email" id="booking-email" class="form-control" placeholder="john@example.com" required>
+            <span class="error-message">A valid email address is required.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-service" class="form-label">Interested Service</label>
+            <select id="booking-service" class="form-control" required>
+              <option value="">Select a service...</option>
+              <option value="kitchen">Modular Kitchen Design</option>
+              <option value="wardrobe">Bespoke Closets & Wardrobes</option>
+              <option value="furniture">Living Room Furniture layout</option>
+              <option value="consultation">Full Interior Consultation</option>
+            </select>
+            <span class="error-message">Please select a service interest.</span>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" id="booking-terms" required>
+            <label for="booking-terms">I accept the Terms & Conditions and consent to storing my data for contact purposes.</label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Schedule My Visit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- --- FOOTER SECTION (Step 10) --- -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <span class="footer-logo">Fatty & Co.</span>
+        <p>Premium architectural spaces tailored for modern minimalism. Elevating the art of domestic living.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Showroom</h4>
+        <p style="font-size: var(--size-label);">742 Luxe Avenue, Design District<br>Beverly Hills, CA 90210</p>
+        <p style="font-size: var(--size-label);">Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size: var(--size-label);"><i class="ph ph-phone"></i> +1-555-019-2831</p>
+        <p style="font-size: var(--size-label);"><i class="ph ph-envelope"></i> design@fattyandco.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fatty & Co. All rights reserved. Crafted with luxury minimalism.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
