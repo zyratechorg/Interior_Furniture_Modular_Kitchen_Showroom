@@ -24,7 +24,7 @@
 
   <main class="auth-wrapper">
     <div class="auth-card">
-      <div class="auth-logo">Fatty & Co.</div>
+      <a href="index.html" class="auth-logo" style="text-decoration: none; color: inherit; display: block;">Fatty & Co.</a>
       <div class="auth-subtitle">Client Portal Access</div>
       
       <form id="login-form">
@@ -34,10 +34,20 @@
           <span class="error-message">A valid email address is required.</span>
         </div>
 
-        <div class="form-group" style="margin-bottom: var(--space-lg);">
+        <div class="form-group" style="margin-bottom: var(--space-md);">
           <label for="password" class="form-label">Password</label>
           <input type="password" id="password" class="form-control" placeholder="Min. 8 characters" required>
           <span class="error-message">Password must contain at least 8 characters.</span>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-lg); width: 100%;">
+          <div class="form-check" style="margin-bottom: 0; width: auto;">
+            <input type="checkbox" id="remember-me">
+            <label for="remember-me" style="margin-top: 2px;">Remember me</label>
+          </div>
+          <div class="auth-switch" style="margin-top: 0;">
+            <a href="#">Forgot password?</a>
+          </div>
         </div>
 
         <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>

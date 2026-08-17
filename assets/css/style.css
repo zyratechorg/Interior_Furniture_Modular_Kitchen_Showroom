@@ -410,6 +410,11 @@ img {
   gap: var(--space-md);
 }
 
+.nav-actions .btn {
+  padding: 8px 24px;
+  font-size: var(--size-label);
+}
+
 .icon-btn {
   background: none;
   border: none;
@@ -535,15 +540,17 @@ img {
 
 /* --- ASYMMETRICAL PORTFOLIO LAYOUT (Masonry / Editorial Grid) --- */
 .portfolio-grid {
-  column-count: 3;
-  column-gap: var(--space-lg);
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-lg);
   max-width: 1400px;
   margin: 0 auto;
   padding-inline: var(--space-md);
+  align-items: stretch;
 }
 
 .portfolio-grid.teaser-grid {
-  column-count: 2;
+  /* Inherits grid-template-columns: repeat(12, 1fr) */
 }
 
 .portfolio-item {
@@ -554,7 +561,6 @@ img {
   box-shadow: var(--shadow-premium);
   display: flex;
   flex-direction: column;
-  margin-bottom: var(--space-lg);
   break-inside: avoid;
 }
 
@@ -1675,8 +1681,11 @@ img {
     max-width: 280px;
   }
 
-  .portfolio-grid {
-    column-count: 1;
+  .portfolio-grid,
+  .portfolio-grid.teaser-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
   }
 
   /* Material Curation Studio Mobile Overrides */
