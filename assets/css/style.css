@@ -694,6 +694,8 @@ img {
   font-size: var(--size-lead);
   margin-bottom: var(--space-lg);
   opacity: 0;
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
 
 .hero-buttons {
@@ -1103,8 +1105,9 @@ img {
 
 .footer-logo {
   font-family: var(--font-heading);
-  font-size: 1.6rem;
+  font-size: 1.85rem;
   font-weight: var(--weight-h3);
+  letter-spacing: -0.01em;
   color: var(--color-primary);
   margin-bottom: var(--space-xs);
 }
