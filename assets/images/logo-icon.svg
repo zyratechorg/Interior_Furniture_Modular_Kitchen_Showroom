@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+  <defs>
+    <linearGradient id="gold-grad-icon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A070" />
+      <stop offset="50%" stop-color="#B08D63" />
+      <stop offset="100%" stop-color="#8C6A43" />
+    </linearGradient>
+  </defs>
+
+  <g>
+    <!-- Outer Diamond / Architectural Frame -->
+    <rect x="2" y="2" width="46" height="46" rx="4" fill="none" stroke="url(#gold-grad-icon)" stroke-width="2" />
+    <rect x="7" y="7" width="36" height="36" rx="2" fill="none" stroke="#B08D63" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.7" />
+    
+    <!-- Stylized Monogram F & Architectural Lines -->
+    <path d="M 17 14 H 34 M 17 14 V 36 M 17 24 H 30" stroke="url(#gold-grad-icon)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="34" cy="14" r="2" fill="url(#gold-grad-icon)" />
+    <circle cx="30" cy="24" r="1.8" fill="url(#gold-grad-icon)" />
+    
+    <!-- Small Decorative Corner Accents -->
+    <line x1="12" y1="36" x2="38" y2="36" stroke="url(#gold-grad-icon)" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>

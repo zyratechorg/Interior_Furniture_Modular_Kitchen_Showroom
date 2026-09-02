@@ -365,6 +365,31 @@ img {
   color: var(--color-primary);
   display: flex;
   align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  transition: opacity var(--transition-speed);
+}
+
+.logo:hover {
+  opacity: 0.88;
+}
+
+.logo-img, .logo img {
+  height: 44px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.35s var(--transition-ease);
+}
+
+[data-theme="dark"] .logo-img {
+  content: url("../images/logo-dark.svg");
+}
+
+.logo:hover .logo-img,
+.logo:hover img {
+  transform: scale(1.02);
 }
 
 .nav-links {
@@ -654,11 +679,11 @@ img {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(180deg, rgba(248, 245, 240, 0.6) 0%, rgba(248, 245, 240, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(248, 245, 240, 0.72) 0%, rgba(248, 245, 240, 0.94) 100%);
 }
 
 [data-theme="dark"] .hero-bg::after {
-  background: linear-gradient(180deg, rgba(18, 17, 16, 0.6) 0%, rgba(18, 17, 16, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(18, 17, 16, 0.75) 0%, rgba(18, 17, 16, 0.95) 100%);
 }
 
 .hero-container {
@@ -680,52 +705,50 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.15em;
   margin-bottom: var(--space-md);
-  opacity: 0;
 }
 
 .hero-title {
   margin-bottom: var(--space-md);
-  opacity: 0;
   max-width: 900px;
+  color: var(--color-primary);
 }
 
 .hero-desc {
-  max-width: 650px;
+  max-width: 680px;
   font-size: var(--size-lead);
+  line-height: 1.6;
   margin-bottom: var(--space-lg);
-  opacity: 0;
-  color: #ffffff;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  color: var(--color-text);
+  font-weight: 440;
 }
 
 .hero-buttons {
   display: flex;
   gap: var(--space-md);
   justify-content: center;
-  opacity: 0;
 }
 
 /* Animations for Hero (Step 11 requirement) */
 .hero-animated .hero-subtitle {
-  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.2s;
+  animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both 0.1s;
 }
 
 .hero-animated .hero-title {
-  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.4s;
+  animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both 0.25s;
 }
 
 .hero-animated .hero-desc {
-  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.6s;
+  animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both 0.4s;
 }
 
 .hero-animated .hero-buttons {
-  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.8s;
+  animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both 0.55s;
 }
 
 @keyframes fadeUp {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
@@ -1110,6 +1133,14 @@ img {
   letter-spacing: -0.01em;
   color: var(--color-primary);
   margin-bottom: var(--space-xs);
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-logo img {
+  height: 42px;
+  width: auto;
+  display: block;
 }
 
 .footer-links {
@@ -1277,6 +1308,15 @@ img {
   font-size: 2.2rem;
   font-weight: var(--weight-h2);
   margin-bottom: var(--space-xs);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-logo img {
+  height: 52px;
+  width: auto;
+  display: block;
 }
 
 .auth-subtitle {
